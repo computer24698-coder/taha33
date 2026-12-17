@@ -1,0 +1,6 @@
+{
+  "name": "Nova AI Studio",
+  "description": "Multi-provider AI Studio with API Manager, streaming chat, Multi-Model Arena, AI Toolbox, Model Explorer, Prompt Library, and Usage Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
